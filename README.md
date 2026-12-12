@@ -105,40 +105,40 @@ or an actual insurance premium calculator.
 
 ## 1. Healthcare Cost Prediction Dashboard
 
-![Prediction Dashboard](docs/images/01_prediction_dashboard.png)
+![Prediction Dashboard](docs/images/prediction_dashboard.png)
 
 ## 2. Healthcare Charges Distribution
 
-![Charges Distribution](docs/images/02_charges_distribution.png)
+![Charges Distribution](docs/images/charges_distribution.png)
 
 ## 3. Age Analysis
 
-![Age Analysis](docs/images/03_age_analysis.png)
+![Age Analysis](docs/images/age_analysis.png)
 
 ## 4. BMI Analysis
 
-![BMI Analysis](docs/images/04_bmi_analysis.png)
+![BMI Analysis](docs/images/bmi_analysis.png)
 
 ## 5. Smoking Analysis
 
-![Smoking Analysis](docs/images/05_smoking_analysis.png)
+![Smoking Analysis](docs/images/smoking_analysis.png)
 
 ## 6. Region Analysis
 
-![Region Analysis](docs/images/06_region_analysis.png)
+![Region Analysis](docs/images/region_analysis.png)
 
 ## 7. Feature Importance
 
-![Feature Importance](docs/images/07_feature_importance.png)
+![Feature Importance](docs/images/feature_importance.png)
 
 ## 8. Model Evaluation
 
-![Model Evaluation](docs/images/08_model_evaluation.png)
+![Model Evaluation](docs/images/model_evaluation.png)
 
 ## 9. Pytest Results
 
-![Pytest Results](docs/images/09_pytest_results.png)
+![Pytest Results](docs/images/pytest_results.png)
 
 ## 10. Project Structure
 
-![Project Structure](docs/images/10_project_structure.png)
+![Project Structure](docs/images/project_structure.png)
